@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(to top, #0a0a0a, #1a1a1a);
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+canvas {
+    background: #222;
+    border: 3px solid #fff;
+    display: block;
+    margin-bottom: 10px;
+}
+
+#status {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
